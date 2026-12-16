@@ -1,6 +1,6 @@
 {
   "coverage_note": "IMDb додається лише за однозначним збігом назви та року; непідтверджені рейтинги не показуються.",
-  "updated": "2026-12-16T01:10+02:00",
+  "updated": "2026-12-16T16:25+02:00",
   "source": "https://iptv-epg.org/files/epg-ua.xml",
   "additional_source": "https://iptvx.one/EPG",
   "channel_groups": {
@@ -4445,132 +4445,6 @@
       "date": "2026-12-16",
       "programmes": [
         {
-          "channel": "Viasat Kino World",
-          "start_time": "00:10",
-          "title": "х/ф Самия",
-          "year": null,
-          "genre": null,
-          "imdb_rating": null,
-          "imdb_id": null
-        },
-        {
-          "channel": "Viasat Kino Comedy HD",
-          "start_time": "00:15",
-          "title": "х/ф Что случилось прошлой ночью",
-          "year": null,
-          "genre": null,
-          "imdb_rating": null,
-          "imdb_id": null
-        },
-        {
-          "channel": "Viasat Serial HD",
-          "start_time": "00:30",
-          "title": "т/с Вероніка 3 ┊ 6 Погоня",
-          "year": null,
-          "genre": null,
-          "imdb_rating": null,
-          "imdb_id": null
-        },
-        {
-          "channel": "Viasat Serial HD",
-          "start_time": "01:10",
-          "title": "т/с Кінець літа ┊ 4",
-          "year": null,
-          "genre": null,
-          "imdb_rating": null,
-          "imdb_id": null
-        },
-        {
-          "channel": "Viasat Kino Action HD",
-          "start_time": "01:35",
-          "title": "х/ф Сила стихии",
-          "year": null,
-          "genre": null,
-          "imdb_rating": null,
-          "imdb_id": null
-        },
-        {
-          "channel": "Viasat Kino HD",
-          "start_time": "01:40",
-          "title": "х/ф Глория Белл",
-          "year": null,
-          "genre": null,
-          "imdb_rating": null,
-          "imdb_id": null
-        },
-        {
-          "channel": "Viasat Kino World",
-          "start_time": "01:50",
-          "title": "х/ф Мемфис",
-          "year": null,
-          "genre": null,
-          "imdb_rating": null,
-          "imdb_id": null
-        },
-        {
-          "channel": "Viasat Serial HD",
-          "start_time": "02:05",
-          "title": "т/с Жінки-вбивці ┊ 5 Тінь",
-          "year": null,
-          "genre": null,
-          "imdb_rating": null,
-          "imdb_id": null
-        },
-        {
-          "channel": "Viasat Kino Comedy HD",
-          "start_time": "02:10",
-          "title": "х/ф Роксана",
-          "year": null,
-          "genre": null,
-          "imdb_rating": null,
-          "imdb_id": null
-        },
-        {
-          "channel": "Viasat Serial HD",
-          "start_time": "02:50",
-          "title": "т/с Вероніка 3 ┊ 6 Погоня",
-          "year": null,
-          "genre": null,
-          "imdb_rating": null,
-          "imdb_id": null
-        },
-        {
-          "channel": "Viasat Kino Action HD",
-          "start_time": "03:10",
-          "title": "х/ф Адреналин 2: Высокое напряжение",
-          "year": null,
-          "genre": null,
-          "imdb_rating": null,
-          "imdb_id": null
-        },
-        {
-          "channel": "Viasat Kino World",
-          "start_time": "03:10",
-          "title": "х/ф Дворецкий",
-          "year": null,
-          "genre": null,
-          "imdb_rating": null,
-          "imdb_id": null
-        },
-        {
-          "channel": "Viasat Kino HD",
-          "start_time": "03:25",
-          "title": "х/ф Линкольн для адвоката",
-          "year": null,
-          "genre": null,
-          "imdb_rating": null,
-          "imdb_id": null
-        },
-        {
-          "channel": "Viasat Serial HD",
-          "start_time": "03:30",
-          "title": "д/с Прикордонні сили США: Мости 2 ┊ 4",
-          "year": null,
-          "genre": null,
-          "imdb_rating": null,
-          "imdb_id": null
-        },
-        {
           "channel": "Viasat Kino Comedy HD",
           "start_time": "04:10",
           "title": "х/ф Взлеты и падения: История Дьюи Кокса",
@@ -5483,12 +5357,769 @@
           "genre": null,
           "imdb_rating": null,
           "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino World",
+          "start_time": "11:05",
+          "title": "х/ф Внуки для начинающих",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "11:15",
+          "title": "т/с Пляжний готель 3 ┊ 2",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Action HD",
+          "start_time": "11:30",
+          "title": "х/ф Пятое измерение",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino HD",
+          "start_time": "11:45",
+          "title": "х/ф Мисс Поттер",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Comedy HD",
+          "start_time": "11:55",
+          "title": "х/ф I. Q. (Коэффициент интеллекта)",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "12:00",
+          "title": "т/с Пляжний готель 3 ┊ 3",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino World",
+          "start_time": "12:45",
+          "title": "х/ф Лу",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "12:45",
+          "title": "т/с Пляжний готель 3 ┊ 4",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino HD",
+          "start_time": "13:15",
+          "title": "х/ф Девушки мечты",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Action HD",
+          "start_time": "13:20",
+          "title": "х/ф Запретное царство",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "13:35",
+          "title": "т/с Пляжний готель 3 ┊ 5",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Comedy HD",
+          "start_time": "13:40",
+          "title": "м/ф Восемь безумных ночей",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "14:20",
+          "title": "д/с Прикордонні сили США: Мости 2 ┊ 1",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino World",
+          "start_time": "14:25",
+          "title": "х/ф Воспоминание",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Action HD",
+          "start_time": "15:00",
+          "title": "х/ф Сахара",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "15:05",
+          "title": "т/с Пляжний готель 3 ┊ 2",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Comedy HD",
+          "start_time": "15:10",
+          "title": "х/ф Паутина Шарлотты",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino HD",
+          "start_time": "15:25",
+          "title": "х/ф Братство танца",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "15:50",
+          "title": "т/с Пляжний готель 3 ┊ 3",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino World",
+          "start_time": "15:55",
+          "title": "х/ф Убийство в Восточном экспрессе",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "16:40",
+          "title": "т/с Пляжний готель 3 ┊ 4",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Action HD",
+          "start_time": "17:00",
+          "title": "х/ф Проклятая",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Comedy HD",
+          "start_time": "17:00",
+          "title": "х/ф Отель для собак",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino HD",
+          "start_time": "17:15",
+          "title": "х/ф Бегущий за ветром",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "17:25",
+          "title": "т/с Пляжний готель 3 ┊ 5",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino World",
+          "start_time": "18:00",
+          "title": "х/ф Малышка Соланж",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "18:15",
+          "title": "д/с Прикордонні сили США: Мости 2 ┊ 1",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Action HD",
+          "start_time": "18:50",
+          "title": "х/ф Тепло наших тел",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "18:55",
+          "title": "т/с Пляжний готель 3 ┊ 6",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Comedy HD",
+          "start_time": "19:00",
+          "title": "х/ф Охота на дикарей",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino HD",
+          "start_time": "19:20",
+          "title": "х/ф Уличный кот по кличке Боб",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino World",
+          "start_time": "19:20",
+          "title": "х/ф Сестры",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "19:40",
+          "title": "т/с Пляжний готель 3 ┊ 7",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Action HD",
+          "start_time": "20:25",
+          "title": "х/ф Затащи меня в Ад",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "20:30",
+          "title": "т/с Пляжний готель 3 ┊ 8",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Comedy HD",
+          "start_time": "21:00",
+          "title": "х/ф Наркотик",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino HD",
+          "start_time": "21:00",
+          "title": "х/ф Американская милашка",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino World",
+          "start_time": "21:00",
+          "title": "х/ф Замуж на 2 дня",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "21:15",
+          "title": "т/с Пляжний готель 4 ┊ 1",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Action HD",
+          "start_time": "22:00",
+          "title": "х/ф Гордая Мэри",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "22:00",
+          "title": "т/с Фенріс ┊ 5 Відкриття",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino World",
+          "start_time": "22:40",
+          "title": "х/ф Инициалы С. Г.",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "22:45",
+          "title": "т/с Залишенець ┊ 1 Дикий кіт",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Comedy HD",
+          "start_time": "23:05",
+          "title": "х/ф Евротур",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Action HD",
+          "start_time": "23:25",
+          "title": "х/ф Другой мир: Восстание ликанов",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "23:25",
+          "title": "т/с Ребус ┊ 1",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino HD",
+          "start_time": "23:40",
+          "title": "х/ф Братья",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
         }
       ]
     },
     {
       "date": "2026-12-18",
-      "programmes": []
+      "programmes": [
+        {
+          "channel": "Viasat Kino World",
+          "start_time": "00:15",
+          "title": "х/ф Ностальгия",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "00:15",
+          "title": "т/с Коробка ┊ 4 Істинно віруючий",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "00:45",
+          "title": "т/с Фенріс ┊ 5 Відкриття",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Action HD",
+          "start_time": "00:55",
+          "title": "х/ф Кровь за кровь",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Comedy HD",
+          "start_time": "00:55",
+          "title": "х/ф Супруги Морган в бегах",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino HD",
+          "start_time": "01:20",
+          "title": "х/ф Неукротимые сердца",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "01:30",
+          "title": "т/с Залишенець ┊ 1 Дикий кіт",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino World",
+          "start_time": "02:10",
+          "title": "х/ф Теряя контроль",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "02:10",
+          "title": "т/с Ребус ┊ 1",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Action HD",
+          "start_time": "02:40",
+          "title": "х/ф Убить Билла 2",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Comedy HD",
+          "start_time": "02:55",
+          "title": "х/ф Городок Семетри",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "03:00",
+          "title": "т/с Коробка ┊ 4 Істинно віруючий",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino HD",
+          "start_time": "03:10",
+          "title": "х/ф Талантливый мистер Рипли",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "03:30",
+          "title": "д/с Прикордонні сили США: Мости 2 ┊ 6",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino World",
+          "start_time": "03:40",
+          "title": "х/ф 2 дня в Париже",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "04:15",
+          "title": "д/с Прикордонні сили США: Мости 2 ┊ 7",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Comedy HD",
+          "start_time": "04:45",
+          "title": "х/ф Свидание со звездой",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino World",
+          "start_time": "05:35",
+          "title": "х/ф Разрисованная вуаль",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "05:35",
+          "title": "д/с Прикордонні сили США: Мости 2 ┊ 8",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Action HD",
+          "start_time": "05:40",
+          "title": "х/ф Проклятая",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino HD",
+          "start_time": "05:50",
+          "title": "х/ф Планета Ка-Пэкс",
+          "year": 2001,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "06:30",
+          "title": "д/с Прикордонні сили США: Мости 2 ┊ 2",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Comedy HD",
+          "start_time": "06:35",
+          "title": "х/ф Испанский-английский",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Action HD",
+          "start_time": "06:55",
+          "title": "х/ф Проклятая",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino HD",
+          "start_time": "07:15",
+          "title": "х/ф Большие спорщики",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino World",
+          "start_time": "07:15",
+          "title": "х/ф Третий акт",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "07:30",
+          "title": "т/с Пляжний готель 3 ┊ 6",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "08:15",
+          "title": "т/с Пляжний готель 3 ┊ 7",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Action HD",
+          "start_time": "08:40",
+          "title": "х/ф Пятое измерение",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Comedy HD",
+          "start_time": "09:00",
+          "title": "х/ф P. S. Я люблю тебя",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "09:00",
+          "title": "т/с Пляжний готель 3 ┊ 8",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino World",
+          "start_time": "09:05",
+          "title": "х/ф Нить",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino HD",
+          "start_time": "09:20",
+          "title": "х/ф День труда",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "09:50",
+          "title": "т/с Пляжний готель 4 ┊ 1",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino Action HD",
+          "start_time": "10:30",
+          "title": "х/ф Останавливающие время",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Serial HD",
+          "start_time": "10:35",
+          "title": "д/с Прикордонні сили США: Мости 2 ┊ 2",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        },
+        {
+          "channel": "Viasat Kino World",
+          "start_time": "10:55",
+          "title": "х/ф Просто вместе",
+          "year": null,
+          "genre": null,
+          "imdb_rating": null,
+          "imdb_id": null
+        }
+      ]
     },
     {
       "date": "2026-12-19",
