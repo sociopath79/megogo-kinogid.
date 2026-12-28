@@ -8,6 +8,7 @@ from html.parser import HTMLParser
 import json
 import os
 import re
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -42,6 +43,20 @@ def fetch(url, timeout=90):
             chunks.append(chunk)
         raw = b"".join(chunks)
     return gzip.decompress(raw) if raw[:2] == b"\x1f\x8b" else raw
+
+def fetch_xmltv(url, timeout=90, attempts=3):
+    """Retry transient downloads and invalid feeds; never trim malformed XML."""
+    for attempt in range(1, attempts + 1):
+        try:
+            root = ET.fromstring(fetch(url, timeout=timeout))
+            if root.tag != "tv":
+                raise ValueError("Expected an XMLTV <tv> document")
+            return root
+        except (OSError, EOFError, ValueError, ET.ParseError) as exc:
+            print(f"XMLTV {url}, attempt {attempt}/{attempts}: {type(exc).__name__}: {exc}")
+            if attempt == attempts:
+                raise
+            time.sleep(2 ** attempt)
 
 def parse_time(value):
     m = re.match(r"(\d{14})\s*([+-]\d{4})?", value or "")
@@ -150,7 +165,13 @@ def main():
     groups = config["groups"]
     aliases = config["aliases"]
     names = [name for group in groups.values() for name in group]
-    root = ET.fromstring(fetch(EPG_URL))
+    primary_error = None
+    try:
+        root = fetch_xmltv(EPG_URL)
+    except (OSError, EOFError, ValueError, ET.ParseError) as exc:
+        primary_error = f"{type(exc).__name__}: {exc}"
+        print("Primary EPG unavailable; trying secondary source:", primary_error)
+        root = ET.Element("tv")
     epg_channels = {}
     for ch in root.findall("channel"):
         name = child_text(ch, "display-name")
@@ -201,7 +222,7 @@ def main():
         })
     # Supplement only channels with explicitly verified regional XMLTV IDs.
     try:
-        secondary = ET.fromstring(fetch(SECONDARY_EPG, timeout=45))
+        secondary = fetch_xmltv(SECONDARY_EPG, timeout=45)
         id_to_name = {v: k for k, v in SECONDARY_IDS.items()}
         # Add only programmes not already provided by the primary source.
         primary_slots = {(p["channel"], day, p["start_time"]) for day, rows in by_date.items() for p in rows}
@@ -211,6 +232,8 @@ def main():
                 continue
             start = parse_time(p.get("start"))
             if not start or start.date().isoformat() not in allowed:
+                continue
+            if (ch, start.date().isoformat(), start.strftime("%H:%M")) in primary_slots:
                 continue
             title = child_text(p, "title")
             if not title or is_placeholder(title):
@@ -233,6 +256,25 @@ def main():
         print("Secondary EPG unavailable:", type(exc).__name__, str(exc)[:180])
     if os.environ.get('ENABLE_TELEPROGRAMA', '0') == '1':
         supplement_teleprograma(by_date)
+    # Historical cache must never make an unsuccessful refresh look successful.
+    if not by_date[today.isoformat()]:
+        raise RuntimeError("No fresh programmes for today; keeping the previous guide unchanged")
+    cached_programmes = 0
+    cached_source_updated = None
+    if primary_error and OUT.exists():
+        try:
+            previous = json.loads(OUT.read_text(encoding="utf-8"))
+            cached_source_updated = previous.get("updated")
+            for old_day in previous.get("days", []):
+                day = old_day.get("date")
+                if day in by_date and day >= today.isoformat():
+                    # Fresh secondary listings take precedence for each channel/day.
+                    refreshed = {p["channel"] for p in by_date[day]}
+                    cached = [p for p in old_day.get("programmes", []) if p["channel"] not in refreshed]
+                    by_date[day].extend(cached)
+                    cached_programmes += len(cached)
+        except (OSError, ValueError, TypeError, KeyError) as exc:
+            print("Fallback EPG cache unavailable:", exc)
     # Availability means actual programme rows, not merely a matching channel name.
     covered = {p["channel"] for rows in by_date.values() for p in rows}
     available = [name for name in names if name in covered]
@@ -247,14 +289,25 @@ def main():
         "updated": dt.datetime.now(KYIV).isoformat(timespec="minutes"),
         "source": EPG_URL,
         "additional_source": SECONDARY_EPG,
+        "primary_source_error": primary_error,
+        "cached_programmes": cached_programmes,
+        "cached_source_updated": cached_source_updated,
         "channel_groups": groups,
         "epg_available": available,
         "epg_missing": missing,
         "days": [{"date": day, "programmes": rows} for day, rows in by_date.items()],
     }
+    if primary_error:
+        output["coverage_note"] += (
+            " Основне джерело EPG недоступне; використано резервне джерело."
+            f" Збережених попередніх програм: {cached_programmes};"
+            f" дата попереднього оновлення: {cached_source_updated or 'невідома'}."
+        )
     OUT.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Channels requested: {len(names)}; matched: {len(available)}; without EPG: {len(missing)}")
     print(f"Saved {sum(len(x) for x in by_date.values())} programmes")
 
 if __name__ == "__main__":
     main()
+
+
